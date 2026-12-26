@@ -9,6 +9,22 @@ Bài tập lớn môn **Phân tích thiết kế thuật toán**. Ngôn ngữ: *
 | Tuyền | Floyd–Warshall, ngưỡng mật độ | Quy hoạch động (theo tập đỉnh trung gian) |
 | Cả nhóm | Oracle vét cạn, bộ test, đo đạc | Biến đổi để trị · Vét cạn/quay lui |
 
+## Môi trường thực nghiệm
+
+Các số liệu trong `results/` và đồ thị trong `figures/` được đo với cấu hình sau:
+
+| Thành phần | Cấu hình |
+|---|---|
+| Máy | Apple M1, RAM 8 GB |
+| Hệ điều hành | macOS 26.6.2 (arm64) |
+| Trình biên dịch | Apple clang version 21.0.0 (clang-2100.1.1.101) |
+| Cờ biên dịch | `-std=c++17 -O2` |
+| Python (vẽ đồ thị) | Python 3.11.15, matplotlib 3.11.2 |
+| Đo đạc | Benchmark chạy đơn luồng; mỗi mức kích thước 5 bộ dữ liệu, mỗi bộ đo 5 lần |
+| Ngôn ngữ | C++17 cho mọi giải thuật (so sánh công bằng), chỉ dùng thư viện chuẩn |
+
+Chạy trên máy khác thì thời gian đo có thể khác; số phép toán và kết quả đường đi không đổi.
+
 ## Cấu trúc thư mục
 
 ```
@@ -50,7 +66,7 @@ make clean && make        # biên dịch mọi chương trình vào bin/
 make verify-tests         # kiểm tra bộ test sinh lại khớp CHECKSUMS.sha256
 make check                # bộ kiểm thử tính đúng (~100 000 phép kiểm)
 make check-leetcode       # chạy 6 bài luyện tập trên ví dụ của đề
-make bench                # đo đạc đầy đủ, ghi results/raw.csv (khoảng 20-30 phút)
+make bench                # đo đạc đầy đủ, ghi results/raw.csv
 python3 -m venv .venv && .venv/bin/pip install matplotlib   # một lần
 make plots                # vẽ lại toàn bộ figures/ từ results/raw.csv (+ sơ đồ ví dụ, lưu đồ)
 ```
