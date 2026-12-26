@@ -1,0 +1,13 @@
+Luot/chot         v0    v1    v2    v3
+khoi tao           0   INF   INF   INF
+1: chot v0         0     2     3   INF
+2: chot v1         0     2     3     3
+3: chot v2         0     2     3     3
+4: chot v3         0     2     3     3
+parent             -     0     0     1
+Nguon 0
+  dist[0] = 0   duong: 0
+  dist[1] = 2   duong: 0 -> 1
+  dist[2] = 3   duong: 0 -> 2
+  dist[3] = 3   duong: 0 -> 1 -> 3
+So phep toan: ops=14 (xet canh=4, so sanh min/heap=10), noi long thanh cong=3, so luot=0

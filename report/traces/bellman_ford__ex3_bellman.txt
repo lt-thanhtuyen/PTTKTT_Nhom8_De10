@@ -1,0 +1,14 @@
+Luot              v0    v1    v2    v3    v4
+khoi tao           0   INF   INF   INF   INF
+sau luot 1         0     6     4     7     2
+sau luot 2         0     2     4     7     2
+sau luot 3         0     2     4     7    -2
+sau luot 4         0     2     4     7    -2
+parent             -     2     3     0     1
+Nguon 0
+  dist[0] = 0   duong: 0
+  dist[1] = 2   duong: 0 -> 3 -> 2 -> 1
+  dist[2] = 4   duong: 0 -> 3 -> 2
+  dist[3] = 7   duong: 0 -> 3
+  dist[4] = -2   duong: 0 -> 3 -> 2 -> 1 -> 4
+So phep toan: ops=40 (xet canh=40, so sanh min/heap=0), noi long thanh cong=7, so luot=4

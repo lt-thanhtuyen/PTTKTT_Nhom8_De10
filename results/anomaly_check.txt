@@ -1,0 +1,6 @@
+tests/bench/density/dense_n400_p1.00_s1.txt
+  ke theo thu tu tang: 99.3025 ms   ke xao tron: 200.173 ms
+tests/bench/density/dense_n400_p0.70_s1.txt
+  ke theo thu tu tang: 147.372 ms   ke xao tron: 148.732 ms
+tests/bench/density/dense_n400_p0.50_s1.txt
+  ke theo thu tu tang: 113.293 ms   ke xao tron: 113.951 ms

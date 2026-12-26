@@ -1,0 +1,6 @@
+# Floyd: duong cheo am, cap bi anh huong
+4 4
+0 1 1
+1 2 -2
+2 1 1
+2 3 1
